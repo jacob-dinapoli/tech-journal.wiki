@@ -1,5 +1,5 @@
 # Jacob's Tech Journal 
-## Course Journal
+## Course Journals
 * [[SYS255-Spr20]]
 
 ***
