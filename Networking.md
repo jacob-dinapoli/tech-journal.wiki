@@ -1,4 +1,4 @@
 * [[Default Gateway]]
 * [[Netmask]]
-* [[RFC 1918]]
+* [[RFC1918 Networks]]
 * [[Centos Networking]]
