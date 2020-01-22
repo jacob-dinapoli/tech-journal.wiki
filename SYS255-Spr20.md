@@ -1,2 +1,3 @@
-These are the labs we are going to be working on in System admin and Network Protocols 1. 
+These are labs that I am thoroughly explain step by step for the user to do. 
+
 * [[Lab01 - Virtual Firewall and Windows 10 Configuration]]
