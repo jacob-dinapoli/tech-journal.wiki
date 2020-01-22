@@ -1,10 +1,10 @@
-# Jacob's Tech Journal 
-## Course Journals
+Jacob's Tech Journal 
+Course Journals
 * [[SYS255-Spr20]]
 
 ***
 
-# Topics
+Topics
 
 * [[Networking]]
 * [[Security]]
