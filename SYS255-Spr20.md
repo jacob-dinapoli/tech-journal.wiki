@@ -3,5 +3,5 @@
 
 Items to research. 
 * [[Default gateway]]
-* [[Netmask]]
+* [[Upstream Gateway]]
 * [[Another Topic]]
