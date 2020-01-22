@@ -1,0 +1,1 @@
+The upstream gateway is the routers address that connects to different network segments, but it still is physically connected with the WAN interface. 
