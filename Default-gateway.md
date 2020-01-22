@@ -1,0 +1,1 @@
+A default gateway makes it possiblefor devices in one network to communicate with devices in another network. For example, if a computer requests a web page, the request goes through the default gateway before exiting the local network to reach the internet. The default gateway transfers internal data to the internet and back again.  
