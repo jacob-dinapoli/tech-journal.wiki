@@ -69,7 +69,7 @@
      * In IP address put 10.0.5.2
      * Check off "Create associated pointer record"
      * Add Host
-Thirteenth Step: Reverse DNS 
+* Thirteenth Step: Reverse DNS 
      * We will add a reverse primary lookup for all IP addresses in the 10.0.5.0/24 Network
      * Right click on Reverse Lookup Zone 
      * Select New Zone 
@@ -79,6 +79,6 @@ Thirteenth Step: Reverse DNS
      * Right click and bring up properties on fw01-user (fw01-jacob-dinapoli)
      * Uncheck the "Update associated pointer record" 
      * Do the same for the ad01
-Fourteenth Step: Create Name Domain Users on ad01
+* Fourteenth Step: Create Name Domain Users on ad01
      * 
 
