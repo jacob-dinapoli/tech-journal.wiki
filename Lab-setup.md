@@ -80,5 +80,45 @@
      * Uncheck the "Update associated pointer record" 
      * Do the same for the ad01
 * Fourteenth Step: Create Name Domain Users on ad01
-     * 
+     * In this step we will create a named domain administrator account as well as a named non-privileged user account. 
+     * On the ad01, locate the Active Directory Users and Computers Option. 
+          * In Server Manager, go to AD DS tab and right click on server name. 
+     * Under the domain's user, right click on the Users tab. 
+          * Select new -→ user. 
+     * I will add a new user(jacob.dinapoli-admin) which will be a Domain Administrator
+     * Click Next
+     * We will uncheck the user must change password at next login(for lab purposes)
+     * The password I will use is "Champlain!123" 
+     * Click Finish.
+     * Right Click on the user just created and select "Add to a group"
+     * Type Domain Admins in the field
+     * Click Check Names. 
+     * Create a non-privileged account(skip the addition to Domain Admins)
+* Fifteenth Step: Preparing wks01 to join yourname.local(jacob-dinapoli.local) 
+     * In this step, we will be setting wks01's DNS to ad01's address(10.0.5.5)
+     * On wks01 desktop, locate to the IPv4 Properties. 
+     * Change the preferred DNS server to the one above. 
 
+Now that you are using your new DNS server, we can attempt to ping by hostname.  The following screen shows that you should be able to do a reverse lookup to fw01's PTR record using nslookup.  You can also ping by fully qualified hostname.  You cannot ping by the unqualified "fw01" hostname because we are not a domain joined system yet nor do we have a DNS suffix configured for yourname.local on wks01.
+
+     * Open up powershell and run these commands: 
+          * hostname 
+          * whoami 
+          * ping fw01-jacob.dinapoli
+               * This command should not work. 
+          * nslookup 10.0.5.2 
+          * nslookup fw01-jacob-dinapoli.jacob.local 
+          * ping fw01-jacob-dinapoli.jacob.local 
+          * ping jacob.local 
+               * This command pings the domain. 
+* Sixteenth Step: Joining wks01 to your new domain
+     * We will be joining the domain that we just created. 
+     * Within the control panel, locate "Computer Name/Domain Changes"
+     * Select the domain bubble and put the domain name (jacob)
+     * if everything went well, you will be prompted for an admin password.
+          * use the one you created on ad01. 
+     * You should have been successfully welcomed to the domain. 
+     * Restart wks01.
+
+
+     
