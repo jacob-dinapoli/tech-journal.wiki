@@ -1,0 +1,2 @@
+- A pointer record is a type of Domain Name System record that resolves an IP address to a domain or host name. 
+- PTR records are used for the reverse DNS lookup; whilst using the IP address, you can obtain the associated domain or host name. 
