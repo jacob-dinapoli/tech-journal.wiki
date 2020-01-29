@@ -7,4 +7,4 @@ In this lab, our environment will need a Domain Name Server so that the user wil
 Items to research: 
 * [[Types of Domains]]
 * [[Reverse DNS]]
-*
+* [[PTR Record]]
