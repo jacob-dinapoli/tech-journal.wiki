@@ -5,6 +5,6 @@ In this lab, our environment will need a Domain Name Server so that the user wil
 [[Lab setup]]
 
 Items to research: 
-* 
+* [[Types of Domains]]
 * 
 *
