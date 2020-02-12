@@ -8,7 +8,7 @@
 ### Topics
 
 * [[Networking]]
-* [[Security]]
+* [[Securing SSH]]
 * [[OpnSense Administration]]
 * [[Windows Administration]]
 * [[File Permissions]]
