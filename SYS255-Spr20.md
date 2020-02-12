@@ -4,3 +4,4 @@
 * [[Lab02 - Server 2019, ADDS and DNS]]
 * [[Lab03 - Linux Configuration]]
 * [[Lab04 - DHCP]]
+* [[Lab05 - ADDS]]
