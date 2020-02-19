@@ -5,3 +5,4 @@
 * [[Lab03 - Linux Configuration]]
 * [[Lab04 - DHCP]]
 * [[Lab05 - ADDS]]
+* [[Lab06 - Assessment]]
