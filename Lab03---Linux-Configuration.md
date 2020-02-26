@@ -2,7 +2,7 @@ In this lab, I will show you step by step the configuration for an operating sys
 
 [[Lab03 Setup]]
 
-Items to Research: 
+Terms to Research: 
 * a
 * b
 * c
