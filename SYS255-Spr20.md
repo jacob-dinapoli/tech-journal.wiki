@@ -6,3 +6,4 @@
 * [[Lab04 - DHCP]]
 * [[Lab05 - ADDS]]
 * [[Lab06 - Assessment]]
+* [[Lab07 - Lab Server Core & Remote Administrator Tools]]
