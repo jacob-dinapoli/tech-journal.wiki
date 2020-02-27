@@ -45,7 +45,7 @@
           - netsh advfirewall firewall set rule group=”Remote File Server Resource Manager Management” new enable=yes
      - On AD02 conect to FS01 using File Server Resource Manager 
           - right click on FS01 and select File Serve Resource Manager
-Step Five: Create a new share on FS01 using Server Manager 
+- Step Five: Create a new share on FS01 using Server Manager 
 
 
 
