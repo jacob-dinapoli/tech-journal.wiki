@@ -46,6 +46,14 @@
      - On AD02 conect to FS01 using File Server Resource Manager 
           - right click on FS01 and select File Serve Resource Manager
 - Step Five: Create a new share on FS01 using Server Manager 
+     - On ad01 go into server manager > file and storage services > share
+     - right click in the empty area and choose new share 
+          - Choose the SMB quick share option
+          - choose the fs01 server 
+          - create a share named Sales and note the path
+               - C:\Shares\Sales
+          - Leave the configure share settings default 
+          - for permissions, add the sales group created earlier and remove the "everyone access to share"
 
 
 
