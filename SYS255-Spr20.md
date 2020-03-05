@@ -7,3 +7,4 @@
 * [[Lab05 - ADDS]]
 * [[Lab06 - Assessment]]
 * [[Lab07 - Lab Server Core & Remote Administrator Tools]]
+* [[Lab08 - Apache Lab]]
