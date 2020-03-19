@@ -1,6 +1,15 @@
 - Step One: web01
+     - Use the command 'nmtui' to configure 
      - Change IP address
           - 10.0.5.4
      - Change hostname
           - web01-jacob
      - Create a named sudo user
+          - useradd jacob
+          - passwd jacob
+               - badpassword123
+     - Add prileges to the user
+          - usermod -aG wheel jacob
+- Step Two: SSH Security
+     - CentOS and other Redhat based Linux servers ship with SSH turned on.  This combined with a known "root" user who is able to attempt login remotely presents a security flaw that must be addressed by the systems administrator before the system is accessible over the internet.  The typical solution involves explicitly preventing root from logging in via the sshd_config file.
+     - Disable remote root ssh access within the PermitRootLogin no flag in  /etc/ssh/sshd_config file. 
