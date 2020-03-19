@@ -13,3 +13,9 @@
 - Step Two: SSH Security
      - CentOS and other Redhat based Linux servers ship with SSH turned on.  This combined with a known "root" user who is able to attempt login remotely presents a security flaw that must be addressed by the systems administrator before the system is accessible over the internet.  The typical solution involves explicitly preventing root from logging in via the sshd_config file.
      - Disable remote root ssh access within the PermitRootLogin no flag in  /etc/ssh/sshd_config file. 
+          - use the letter i to INSERT (edit)
+          - Type the command 'vi /etc/ssh/sshd_config'
+          - Change the line '#PermitRootLogin yes' to 'PermitRootLogin no'
+     - restart sshd
+          - systemctl restart
+
