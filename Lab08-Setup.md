@@ -1,0 +1,6 @@
+- Step One: web01
+     - Change IP address
+          - 10.0.5.4
+     - Change hostname
+          - web01-jacob
+     - Create a named sudo user
