@@ -2,8 +2,14 @@
      - Use the command 'nmtui' to configure 
      - Change IP address
           - 10.0.5.4
+     - Change Gateway
+          - 10.0.5.2
+     - Change DNS Server
+          - 10.0.5.6
      - Change hostname
           - web01-jacob
+     - Add Search Domain
+          - jacob.local
      - Create a named sudo user
           - useradd jacob
           - passwd jacob
@@ -18,4 +24,14 @@
           - Change the line '#PermitRootLogin yes' to 'PermitRootLogin no'
      - restart sshd
           - systemctl restart
+     - On AD01 
+          - Type the commands 
+               - ssh jacob@web01-jacob
+               - nslookup 10.0.5.4
+               - ping -c1 champlain.edu
+- Step Three: Running Apache
+     - Using yum install the httpd package:
+     - Type the following command,
+          - yum install httpd (make sure you are in root mode)
+
 
