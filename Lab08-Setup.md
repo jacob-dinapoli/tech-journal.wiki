@@ -66,8 +66,28 @@
           - rm /etc/httpd/conf.d/welcome.conf
      - systemctl restart httpd
      - use the following command to create the new welcome file
-     - vi /var/www/html/index.html
+          - vi /var/www/html/index.html
      - **LEARN HTML**
+- Step Four: PHP
+     - Static content is useful, but today's web applications are powered by dynamic data and rendered via scripting languages such as php.  You will need to restart httpd after installing PHP.
+     - Type the following command to install php
+          - yum install php
+     - Restart httpd
+          - systemctl restart httpd
+     - edit the index.php file 
+          vi /var/www/html/index.php
+     - add whatever u want in this file
+- Step 5: Linux Domain Join
+     - We are currently administering systems using multiple credential stores.  Each Linux system has their own local credentials (/etc/passwd and /etc/shadow), while Windows has both local accounts and centralized accounts in the form of active directory.  We are going to leverage Windows ADDS to consolidate our future Linux accounts.
+     - Install realmd
+     - The ability to easily join a Linux system to a Windows Active Directory Domain is a huge win for centralized account management and security.  We are going to join our web01 server to yourname.local domain.
+     - Type the following command 
+          - sudo yum install realmd samba samba-common oddjob oddjob-mkhomedir sssd
+     - Join the domain 
+     - Type the following command: 
+          - realm join --user=your-domain-admin-username@yourdomain.local yourdomain.local
+realm list
+
      
 
 
