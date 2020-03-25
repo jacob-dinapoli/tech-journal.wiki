@@ -59,6 +59,16 @@
                - source-ports: 
                - icmp-blocks: 
                - rich rules:
+     - On wks browse to web01 by hostname
+          - in the chrome search bar type 'web01-jacob/'
+     - Go ahead and remove the welcome.conf file referenced in the message and add a new file to /var/www/html/ called index.html.  Add a welcome message including your hostname.  Make sure you restart httpd, after you remove welcome.conf .
+     - type to following command to remove the file
+          - rm /etc/httpd/conf.d/welcome.conf
+     - systemctl restart httpd
+     - use the following command to create the new welcome file
+     - vi /var/www/html/index.html
+     - **LEARN HTML**
+     
 
 
 
