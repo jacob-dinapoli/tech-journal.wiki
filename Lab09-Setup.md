@@ -38,4 +38,24 @@
      - We are going to work with the /etc/group and /etc/passwd files.  We will run through the example using /etc/group, and you will extend the example to do similar things with the /etc/passwd file.
      - The following one line command will parse the /etc/group file and pluck out the first, third and fourth fields: 
           - awk -F '[:]' '{ print "group:" $1, " groupid:" $3 " members:" $4 }' /etc/group
-Step Four: Pipelining with |
+- Step Four: Pipelining with |
+     - In many cases we wish to filter the results of a script or command down using grep.  In this case, we only want to show entries with the group "wheel", this should show your sudo users.
+     - Type the following command
+          - awk -F '[:]' '{ pring "group:" $1, " groupid:" $3 " members:" $4 }' /etc/group | grep wheel 
+     - Check out the following [documentation](https://linux.die.net/man/5/passwd) 
+- Step Five: /etc/passwd
+     - Your job is to create a similar script to the one that parsed /etc/group.  We are interested in the name, uid, gid, directory and shell fields. Your command should look similiar t this: 
+          - awk -F '[:]' '{ print "name:" $1, " uid:" $3, " group_id:" $4, " homedir:" $6, " shell:" $7 }' /etc/passwd
+- Step Six: Brace Expansion 
+     - The following example shows how curly braces { } can be used in common commands to execute multiple commands at the same time.
+          - mkdir -p bashstuff/{dira,dirb,dirc}/sub1/sub2
+          - tree bashstuff/
+- Step Seven: Loops
+     - Execute the following commands:
+          - seq 1 10 
+          - for i in $(seq 1 10); do echo num:$i; done
+     - Convert to a script called loop.sh
+          - vi loop.sh
+     - Run the commands:
+          - cat loop.sh
+          - bash loop.sh
