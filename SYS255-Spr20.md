@@ -8,3 +8,4 @@
 * [[Lab06 - Assessment]]
 * [[Lab07 - Lab Server Core & Remote Administrator Tools]]
 * [[Lab08 - Apache Lab]]
+* [[Lab09 - Bash Scripting]]
