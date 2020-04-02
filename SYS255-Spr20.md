@@ -9,3 +9,4 @@
 * [[Lab07 - Lab Server Core & Remote Administrator Tools]]
 * [[Lab08 - Apache Lab]]
 * [[Lab09 - Bash Scripting]]
+* [[Lab10 - PowerShell Scripting]]
