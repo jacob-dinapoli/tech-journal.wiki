@@ -23,3 +23,14 @@ The easiest way to start powershell is to launch it from the start menu.  You ca
      - Type the following commands:
           - Set-Alias -Name ifconfig -value ipconfig
           - ifconfig
+- Step Five: Creating a Script
+     - Take the list of servers (servers.txt), and powershell file(servers.ps1), you may wish to have windows explorer show file extensions.You will notice right away when executing the script via ./servers.ps1 that there is an error.  You have to configure windows to allow powershell scripting.
+     - Write the following commands
+          - mkdir scripting 
+          - cd scripting
+          - notepad servers.txt
+          - $servers=Get-Content .\servers.txt
+          - foreach($server in $servers)
+- Step Six: Parameters
+     - The script, as created, has a flaw in that the path and file name of the servers.txt file are "hard-coded", as opposed to being dynamically passed in as a parameter.  Take a look at the following program, and then extend servers.ps1 to accept a file path as a parameter.
+     - 
