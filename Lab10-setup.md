@@ -17,3 +17,9 @@ The easiest way to start powershell is to launch it from the start menu.  You ca
                - Write-Host $item
                - }
 - Step Three: Aliasing and Get-ChildItem
+     - The following screenshot further illustrates the object oriented nature of powershell.   The legacy dir and ls commands really point to a Powershell "cmdlet" called Get-ChildItem.  If the object contains other objects, it can be enumerated.
+- Step Four: Create your own Alias
+     - Here's a common alias used in Windows by those who grew up with Linux. Note the error when the linux admin types in ifconfig. Setting the alias this way only lasts for the current session.  If you want one to be persistent, you need to research powershell profiles. 
+     - Type the following commands:
+          - Set-Alias -Name ifconfig -value ipconfig
+          - ifconfig
