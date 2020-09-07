@@ -41,9 +41,13 @@ Requirements
           - subnet: 255.255.255.0
           - gateway: 10.0.5.2
           - dns: 10.0.5.5
-      - Connect to the domain 
-      - run same commands in powershell as in "Installing AD on server core"
-
+     - Connect to the domain 
+     - run same commands in powershell as in "Installing AD on server core"
+     -  Add AD01 to the list of managed servers
+          - right click on all servers in server manager
+          - Click add server and type IP address 10.0.5.5
+- Domain Users
+     - locate to the Active directory users and computers
 
 
 
