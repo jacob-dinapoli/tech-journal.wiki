@@ -1,5 +1,3 @@
-### Pre-flight Check
+Main Page for lab testing out CentOS v8 features.
 
-login with the credentials 
-    root
-    Ch@mpl@1n!20
+CentOS setup
