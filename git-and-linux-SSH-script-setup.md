@@ -25,5 +25,35 @@ Within tech-journal create a directory and subdirectory
     $ vi docker.txt
     $ vi hosts
 
+### Add, commit and push.
+
+    $ git add .
+    $ git commit -m "..."
+    $ git push
+
+### Git clone
+Once pushed, you can always recover files deleted locally by doing a git checkout.  Delete the README.md file from the local repo.
+
+    $ cat README.md
+    $ rm README.md
+    $ git checkout
+    $ cat README.md
+
+### Clone your repo on wks01
+Find and execute git-bash and then clone your repo
+
+    $ cd Desktop/
+    $ git clone https://github.com/jacob-dinapoli/tech-journal
+
+### Modify your repo 
+Create a wks01 directory with a README.md file with some arbitrary content.
+
+    $ cd tech-journal/SYS265/wks01/
+    $ hostname
+    $ echo hostname >> README.md
+    $ cat README.md
+ 
+
+
 
 
