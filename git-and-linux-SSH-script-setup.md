@@ -59,6 +59,27 @@ Clone your tech journal to web01.  You will need to install git.
 
 Let's organize our local repository a bit and then push the changes up to github.  We are going to create a few directories and a shell script called secure-ssh.sh
 
+    $ pwd
+    $ mkdir -p linux/{public-keys,centos7}
+    $ cd linux/
+    $ ls
+    $ nano centos7/secure-ssh.sh
+    $ chmod +x centos7/secure-ssh.sh
+    $ cat centos7/secure-ssh.sh
+
+### Push changes to github
+
+    $ git add .
+    $ git commit -m "linux"
+    $ git push
+
+### RSA keypair
+Create an RSA Keypair on web01, no passphrase is required.  Copy the PUBLIC key to the local repo, see the last two lines.
+
+
+
+
+
 
 
 
